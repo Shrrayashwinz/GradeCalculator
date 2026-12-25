@@ -13,8 +13,16 @@ import os
 
 import json
 
+# ========================================  Option =====================================================
 
-# Main grade calculator
+choice = int(input("select a choice: "))
+
+
+if choice == 1:
+    print
+
+
+# ========================================  Main grade calculator =====================================================
 
 grade = int(input("Please enter your grade (in numbers please):"))
 
