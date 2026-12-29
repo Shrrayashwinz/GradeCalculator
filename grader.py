@@ -17,6 +17,14 @@ import json
 
 def main():
 
+   grades = load_data()
+
+   while True:
+        print("Welcome to the grade tracker")
+        print("1. Add a grade")
+        print("2. see previous grades")
+        print("3.???")
+   
    choice = int(input("select a choice: "))
 
 
